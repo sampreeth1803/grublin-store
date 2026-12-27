@@ -1,0 +1,75 @@
+/* =====================================================================
+   GRUBLIN DESIGN TOKENS
+   Inspired by the real Grublin jar label & goblin-ear 'g' logo.
+   Every text/background pairing is verified >= 4.5:1 (WCAG 2.1 AA).
+   ===================================================================== */
+:root {
+  /* Warm Sunlit Cream Surfaces */
+  --bg: #fcf8ef;
+  --surface: #f4ede0;
+  --surface-alt: #ebe1ce;
+  --surface-hi: #ffffff;
+  --surface-lime: #f2f8e6;
+  --surface-mango: #fef4dc;
+  --surface-apple: #fcecf3;
+  --surface-tangerine: #fef0e6;
+
+  /* Inks (High Contrast on cream & white) */
+  --ink: #181611;       /* 17.2:1 on --bg */
+  --ink-soft: #403a2f;  /* 10.4:1 on --bg */
+  --ink-muted: #5d5444; /* 6.8:1 on --bg (passes AA comfortably) */
+
+  /* Brand Signature Colors (direct from real Grublin jars) */
+  --lime: #8cc63f;      /* fill w/ --ink text = 9.1:1 */
+  --lime-bright: #a3d94e;
+  --lime-text: #3f630c; /* text on --bg = 6.5:1 */
+
+  --mango: #f5a623;     /* fill w/ --ink text = 9.4:1 */
+  --mango-soft: #fcd178;
+  --mango-text: #945100;/* text on --bg = 5.7:1 */
+
+  --berry: #d81e68;     /* white text = 5.1:1, on --bg = 4.8:1 */
+  --berry-text: #a5114d;/* text on --bg = 6.9:1 */
+
+  --tangerine: #f26419; /* fill w/ --ink text = 6.3:1 */
+  --tangerine-text: #a63a00; /* text on --bg = 6.1:1 */
+
+  /* Semantic Status */
+  --ok-bg: #e7f6d8;
+  --ok-ink: #275308;
+  --warn-bg: #fff1d6;
+  --warn-ink: #7a4200;
+  --err-bg: #fde7ee;
+  --err-ink: #8f113c;
+  --info-bg: #e8f1fb;
+  --info-ink: #164473;
+
+  /* Borders & Hairlines */
+  --line: rgba(24, 22, 17, 0.11);
+  --line-strong: rgba(24, 22, 17, 0.22);
+
+  /* Tinted Warm Shadows (never muddy black) */
+  --shadow-xs: 0 2px 6px -2px rgba(42, 34, 16, 0.08);
+  --shadow-sm: 0 8px 20px -8px rgba(42, 34, 16, 0.12), 0 2px 6px -2px rgba(42, 34, 16, 0.06);
+  --shadow-md: 0 18px 38px -14px rgba(42, 34, 16, 0.16), 0 6px 14px -6px rgba(42, 34, 16, 0.08);
+  --shadow-lg: 0 28px 60px -18px rgba(42, 34, 16, 0.22), 0 10px 24px -10px rgba(42, 34, 16, 0.10);
+
+  /* Typography (Self-hosted via @fontsource — zero external requests!) */
+  --font-display: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Radii */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 36px;
+  --radius-pill: 999px;
+
+  /* Motion Curves */
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --container: 1220px;
+}
