@@ -634,7 +634,7 @@ export const CheckoutPage: React.FC = () => {
         </div>
 
         {/* Right Sticky Order Summary */}
-        <aside className="panel" style={{ position: 'sticky', top: 96 }} aria-label="Order summary">
+        <aside className="panel checkout-summary-sticky" aria-label="Order summary">
           <h2 className="font-display" style={{ fontSize: '1.35rem', marginBottom: '1rem' }}>
             Order Summary
           </h2>

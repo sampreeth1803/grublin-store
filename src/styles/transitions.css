@@ -287,8 +287,17 @@
   box-shadow: var(--shadow-lg);
 }
 @media (max-width: 640px) {
-  .card-stack:hover .stack-card-1 { transform: translate3d(-44px, 18px, 0) rotate(-10deg) scale(0.92); }
-  .card-stack:hover .stack-card-2 { transform: translate3d(44px, 18px, 0) rotate(10deg) scale(0.92); }
+  .card-stack {
+    height: 310px;
+    max-width: 340px;
+  }
+  .stack-card {
+    inset: 8px 14px;
+    padding: 1.05rem;
+    border-radius: 22px;
+  }
+  .card-stack:hover .stack-card-1 { transform: translate3d(-28px, 14px, 0) rotate(-8deg) scale(0.92); }
+  .card-stack:hover .stack-card-2 { transform: translate3d(28px, 14px, 0) rotate(8deg) scale(0.92); }
 }
 
 /* ---- 10. Error State Shake ---- */
