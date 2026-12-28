@@ -66,6 +66,7 @@ export const Header: React.FC = () => {
             <span style={{ lineHeight: 1.05 }}>
               <Wordmark size="1.65rem" />
               <span
+                className="brand-subtitle"
                 style={{
                   display: 'block',
                   fontSize: '0.72rem',
@@ -136,7 +137,7 @@ export const Header: React.FC = () => {
               aria-label={`Open shopping bag (${cartCount} items)`}
             >
               <ShoppingBag size={18} aria-hidden="true" />
-              <span>Bag</span>
+              <span className="btn-bag-label">Bag</span>
               <NumberPop
                 value={cartCount}
                 style={{

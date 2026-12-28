@@ -90,7 +90,7 @@ export const OrderConfirmationPage: React.FC = () => {
                 {order.shipping.landmark ? `, ${order.shipping.landmark}` : ''}, {order.shipping.city}, {order.shipping.state} – {order.shipping.pinCode}
               </div>
             </div>
-            <div style={{ textAlign: 'right' }}>
+            <div className="receipt-meta-right">
               <strong>Payment Reference:</strong>
               <div className="num" style={{ color: 'var(--ink-soft)' }}>{order.paymentRef ?? 'N/A'}</div>
               <div style={{ fontSize: '0.8rem', color: 'var(--ink-muted)' }}>

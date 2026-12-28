@@ -66,7 +66,7 @@ export const HomePage: React.FC = () => {
               We started <strong>Grublin</strong> in Bengaluru to turn everyday fruit into light, crunchy snack jars you can actually toss in your bag. Skip the Instagram DM queue and order directly online.
             </p>
 
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem', alignItems: 'center', marginBottom: '1.65rem' }}>
+            <div className="hero-actions-row">
               <button
                 type="button"
                 onClick={() => addToCart('mango-apple-duo', 1, undefined, true)}
