@@ -54,7 +54,15 @@ export const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
         {product.badge && (
           <span
             className={`pill ${product.isComingSoon ? 'pill-info' : product.accent === 'apple' ? 'pill-berry' : 'pill-dark'}`}
-            style={{ position: 'absolute', top: 12, left: 12, boxShadow: 'var(--shadow-xs)' }}
+            style={{
+              position: 'absolute',
+              top: 12,
+              left: 12,
+              maxWidth: 'calc(100% - 68px)',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+              boxShadow: 'var(--shadow-xs)',
+            }}
           >
             {product.badge}
           </span>
@@ -107,7 +115,7 @@ export const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
           <ArrowRight size={17} aria-hidden="true" />
         </Link>
       ) : (
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.65rem', paddingTop: '0.2rem' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '0.6rem', paddingTop: '0.2rem' }}>
           <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.45rem' }}>
             <span className="num" style={{ fontSize: '1.35rem', fontWeight: 700 }}>
               ₹{product.price}
@@ -124,7 +132,7 @@ export const ProductCard: React.FC<{ product: Product }> = ({ product }) => {
             disabled={isOutOfStock}
             onClick={handleAdd}
             className={`btn btn-sm ${justAdded ? 'btn-primary' : 'btn-lime'}`}
-            style={{ minHeight: 42, paddingInline: '1rem' }}
+            style={{ minHeight: 42, paddingInline: '0.85rem', flex: '1 1 128px', maxWidth: '100%' }}
             aria-label={`Add ${product.name} to shopping bag`}
           >
             <IconSwap swapped={justAdded} first={<Plus size={16} />} second={<Check size={16} />} />
